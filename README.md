@@ -99,9 +99,9 @@ python -m unittest discover -s tests -v
 - Data comes from a local mock server, so no real pharmacy websites are contacted.
 
 ## Team
-
-Pavan Kumar M S - 26MCAR0204
-Nandan T R - 26MCAR0075
-Mohammed Nabeel - 26MCAR060
-Keerthi Vasan - 26MCAR096
-Sudhanva P Kikkeri - 26MCAR0109
+ 
+- Pavan Kumar M S - 26MCAR0204
+- Nandan T R - 26MCAR0075
+- Mohammed Nabeel - 26MCAR060
+- Keerthi Vasan - 26MCAR096
+- Sudhanva P Kikkeri - 26MCAR0109
