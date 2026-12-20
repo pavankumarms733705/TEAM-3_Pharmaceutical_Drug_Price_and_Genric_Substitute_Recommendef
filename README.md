@@ -1,7 +1,7 @@
 # PharmaLens: Pharmaceutical Drug Price and Generic Substitute Recommender
 
 PharmaLens collects medicine listings from multiple pharmacies, normalizes the salt/composition text, and recommends cheaper generic substitutes that have the same composition as a branded drug. It comes with a command-line pipeline and a web dashboard.
-
+ 
 ## Features
 
 - **Multi-pharmacy crawler**: 3 scrapers (MedMart, CarePlus, JanAushadhi) with pagination, rate limiting and retry on HTTP 429. Runs against a built-in mock pharmacy server.
