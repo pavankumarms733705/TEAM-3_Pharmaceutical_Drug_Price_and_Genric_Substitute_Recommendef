@@ -1,0 +1,1459 @@
+{
+  "version": "v7",
+  "created_at": "2026-12-09T10:27:57.911072+00:00",
+  "pharmacies": [
+    "CarePlus",
+    "JanAushadhi",
+    "MedMart"
+  ],
+  "total_listings": 57,
+  "unique_canonical_drugs": 18,
+  "records": [
+    {
+      "sku_id": "MM-001",
+      "brand_name": "Crocin Advance Plus",
+      "pharmacy_name": "MedMart",
+      "raw_composition": "Paracetamol 500mg + Caffeine 30mg",
+      "ingredients": [
+        {
+          "name": "caffeine",
+          "dosage_mg": 30.0,
+          "unit": "mg"
+        },
+        {
+          "name": "paracetamol",
+          "dosage_mg": 500.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "caffeine:30mg + paracetamol:500mg",
+      "salt_hash": "9a86a127dc6c",
+      "mrp": 48.0,
+      "pack_size": 10,
+      "unit_price": 4.8,
+      "total_active_mg": 530.0,
+      "price_per_mg": 0.009057,
+      "therapeutic_class": "Analgesic",
+      "is_generic": false,
+      "url": "http://medmart.mock.local/catalog?page=1#MM-001"
+    },
+    {
+      "sku_id": "MM-002",
+      "brand_name": "ParaCaff Generic",
+      "pharmacy_name": "MedMart",
+      "raw_composition": "Paracetamol IP (500mg) + Caffeine (30mg)",
+      "ingredients": [
+        {
+          "name": "caffeine",
+          "dosage_mg": 30.0,
+          "unit": "mg"
+        },
+        {
+          "name": "paracetamol",
+          "dosage_mg": 500.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "caffeine:30mg + paracetamol:500mg",
+      "salt_hash": "9a86a127dc6c",
+      "mrp": 18.0,
+      "pack_size": 10,
+      "unit_price": 1.8,
+      "total_active_mg": 530.0,
+      "price_per_mg": 0.003396,
+      "therapeutic_class": "Analgesic",
+      "is_generic": true,
+      "url": "http://medmart.mock.local/catalog?page=1#MM-002"
+    },
+    {
+      "sku_id": "MM-003",
+      "brand_name": "Dolo 650",
+      "pharmacy_name": "MedMart",
+      "raw_composition": "Paracetamol IP 650mg",
+      "ingredients": [
+        {
+          "name": "paracetamol",
+          "dosage_mg": 650.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "paracetamol:650mg",
+      "salt_hash": "168b61cca137",
+      "mrp": 34.0,
+      "pack_size": 15,
+      "unit_price": 2.266667,
+      "total_active_mg": 650.0,
+      "price_per_mg": 0.003487,
+      "therapeutic_class": "Analgesic",
+      "is_generic": false,
+      "url": "http://medmart.mock.local/catalog?page=1#MM-003"
+    },
+    {
+      "sku_id": "MM-004",
+      "brand_name": "Combiflam",
+      "pharmacy_name": "MedMart",
+      "raw_composition": "Ibuprofen 400mg + Paracetamol 325mg",
+      "ingredients": [
+        {
+          "name": "ibuprofen",
+          "dosage_mg": 400.0,
+          "unit": "mg"
+        },
+        {
+          "name": "paracetamol",
+          "dosage_mg": 325.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "ibuprofen:400mg + paracetamol:325mg",
+      "salt_hash": "ac57d1b6a5ce",
+      "mrp": 45.0,
+      "pack_size": 20,
+      "unit_price": 2.25,
+      "total_active_mg": 725.0,
+      "price_per_mg": 0.003103,
+      "therapeutic_class": "Analgesic",
+      "is_generic": false,
+      "url": "http://medmart.mock.local/catalog?page=1#MM-004"
+    },
+    {
+      "sku_id": "MM-005",
+      "brand_name": "Augmentin 625 Duo",
+      "pharmacy_name": "MedMart",
+      "raw_composition": "Amoxicillin Trihydrate 500mg + Potassium Clavulanate 125mg",
+      "ingredients": [
+        {
+          "name": "amoxicillin",
+          "dosage_mg": 500.0,
+          "unit": "mg"
+        },
+        {
+          "name": "clavulanic acid",
+          "dosage_mg": 125.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "amoxicillin:500mg + clavulanic acid:125mg",
+      "salt_hash": "9a9117a25559",
+      "mrp": 220.0,
+      "pack_size": 10,
+      "unit_price": 22.0,
+      "total_active_mg": 625.0,
+      "price_per_mg": 0.0352,
+      "therapeutic_class": "Antibiotic",
+      "is_generic": false,
+      "url": "http://medmart.mock.local/catalog?page=1#MM-005"
+    },
+    {
+      "sku_id": "MM-006",
+      "brand_name": "Moxclav 625 Generic",
+      "pharmacy_name": "MedMart",
+      "raw_composition": "Amoxicillin 500mg + Clavulanic Acid 125mg",
+      "ingredients": [
+        {
+          "name": "amoxicillin",
+          "dosage_mg": 500.0,
+          "unit": "mg"
+        },
+        {
+          "name": "clavulanic acid",
+          "dosage_mg": 125.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "amoxicillin:500mg + clavulanic acid:125mg",
+      "salt_hash": "9a9117a25559",
+      "mrp": 98.0,
+      "pack_size": 10,
+      "unit_price": 9.8,
+      "total_active_mg": 625.0,
+      "price_per_mg": 0.01568,
+      "therapeutic_class": "Antibiotic",
+      "is_generic": true,
+      "url": "http://medmart.mock.local/catalog?page=1#MM-006"
+    },
+    {
+      "sku_id": "MM-007",
+      "brand_name": "Azithral 500",
+      "pharmacy_name": "MedMart",
+      "raw_composition": "Azithromycin Dihydrate 500mg",
+      "ingredients": [
+        {
+          "name": "azithromycin",
+          "dosage_mg": 500.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "azithromycin:500mg",
+      "salt_hash": "79c056704e0f",
+      "mrp": 132.0,
+      "pack_size": 5,
+      "unit_price": 26.4,
+      "total_active_mg": 500.0,
+      "price_per_mg": 0.0528,
+      "therapeutic_class": "Antibiotic",
+      "is_generic": false,
+      "url": "http://medmart.mock.local/catalog?page=2#MM-007"
+    },
+    {
+      "sku_id": "MM-008",
+      "brand_name": "Taxim-O 200",
+      "pharmacy_name": "MedMart",
+      "raw_composition": "Cefixime IP 200mg",
+      "ingredients": [
+        {
+          "name": "cefixime",
+          "dosage_mg": 200.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "cefixime:200mg",
+      "salt_hash": "6b40532067c3",
+      "mrp": 118.0,
+      "pack_size": 10,
+      "unit_price": 11.8,
+      "total_active_mg": 200.0,
+      "price_per_mg": 0.059,
+      "therapeutic_class": "Antibiotic",
+      "is_generic": false,
+      "url": "http://medmart.mock.local/catalog?page=2#MM-008"
+    },
+    {
+      "sku_id": "MM-009",
+      "brand_name": "Glycomet-GP 2",
+      "pharmacy_name": "MedMart",
+      "raw_composition": "Metformin Hydrochloride 500mg + Glimepiride 2mg",
+      "ingredients": [
+        {
+          "name": "glimepiride",
+          "dosage_mg": 2.0,
+          "unit": "mg"
+        },
+        {
+          "name": "metformin",
+          "dosage_mg": 500.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "glimepiride:2mg + metformin:500mg",
+      "salt_hash": "baa01514c6c6",
+      "mrp": 152.0,
+      "pack_size": 15,
+      "unit_price": 10.133333,
+      "total_active_mg": 502.0,
+      "price_per_mg": 0.020186,
+      "therapeutic_class": "Antidiabetic",
+      "is_generic": false,
+      "url": "http://medmart.mock.local/catalog?page=2#MM-009"
+    },
+    {
+      "sku_id": "MM-010",
+      "brand_name": "Glycomet 500 SR",
+      "pharmacy_name": "MedMart",
+      "raw_composition": "Metformin Hydrochloride IP 500mg",
+      "ingredients": [
+        {
+          "name": "metformin",
+          "dosage_mg": 500.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "metformin:500mg",
+      "salt_hash": "8f80accc3192",
+      "mrp": 48.0,
+      "pack_size": 20,
+      "unit_price": 2.4,
+      "total_active_mg": 500.0,
+      "price_per_mg": 0.0048,
+      "therapeutic_class": "Antidiabetic",
+      "is_generic": false,
+      "url": "http://medmart.mock.local/catalog?page=2#MM-010"
+    },
+    {
+      "sku_id": "MM-011",
+      "brand_name": "Janumet 50/500",
+      "pharmacy_name": "MedMart",
+      "raw_composition": "Sitagliptin 50mg + Metformin HCl 500mg",
+      "ingredients": [
+        {
+          "name": "metformin",
+          "dosage_mg": 500.0,
+          "unit": "mg"
+        },
+        {
+          "name": "sitagliptin",
+          "dosage_mg": 50.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "metformin:500mg + sitagliptin:50mg",
+      "salt_hash": "64f8742a2dee",
+      "mrp": 290.0,
+      "pack_size": 14,
+      "unit_price": 20.714286,
+      "total_active_mg": 550.0,
+      "price_per_mg": 0.037662,
+      "therapeutic_class": "Antidiabetic",
+      "is_generic": false,
+      "url": "http://medmart.mock.local/catalog?page=2#MM-011"
+    },
+    {
+      "sku_id": "MM-012",
+      "brand_name": "Atorva 20",
+      "pharmacy_name": "MedMart",
+      "raw_composition": "Atorvastatin Calcium 20mg",
+      "ingredients": [
+        {
+          "name": "atorvastatin",
+          "dosage_mg": 20.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "atorvastatin:20mg",
+      "salt_hash": "761206e8e873",
+      "mrp": 148.0,
+      "pack_size": 15,
+      "unit_price": 9.866667,
+      "total_active_mg": 20.0,
+      "price_per_mg": 0.493333,
+      "therapeutic_class": "Cardiovascular",
+      "is_generic": false,
+      "url": "http://medmart.mock.local/catalog?page=2#MM-012"
+    },
+    {
+      "sku_id": "MM-013",
+      "brand_name": "Telma 40",
+      "pharmacy_name": "MedMart",
+      "raw_composition": "Telmisartan IP 40mg",
+      "ingredients": [
+        {
+          "name": "telmisartan",
+          "dosage_mg": 40.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "telmisartan:40mg",
+      "salt_hash": "f2842695e6ae",
+      "mrp": 182.0,
+      "pack_size": 15,
+      "unit_price": 12.133333,
+      "total_active_mg": 40.0,
+      "price_per_mg": 0.303333,
+      "therapeutic_class": "Cardiovascular",
+      "is_generic": false,
+      "url": "http://medmart.mock.local/catalog?page=3#MM-013"
+    },
+    {
+      "sku_id": "MM-014",
+      "brand_name": "Amlong 5",
+      "pharmacy_name": "MedMart",
+      "raw_composition": "Amlodipine Besylate 5mg",
+      "ingredients": [
+        {
+          "name": "amlodipine",
+          "dosage_mg": 5.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "amlodipine:5mg",
+      "salt_hash": "7d3504ea8ff8",
+      "mrp": 44.0,
+      "pack_size": 15,
+      "unit_price": 2.933333,
+      "total_active_mg": 5.0,
+      "price_per_mg": 0.586667,
+      "therapeutic_class": "Cardiovascular",
+      "is_generic": false,
+      "url": "http://medmart.mock.local/catalog?page=3#MM-014"
+    },
+    {
+      "sku_id": "MM-015",
+      "brand_name": "Pan-D",
+      "pharmacy_name": "MedMart",
+      "raw_composition": "Pantoprazole Sodium 40mg + Domperidone Maleate 30mg",
+      "ingredients": [
+        {
+          "name": "domperidone",
+          "dosage_mg": 30.0,
+          "unit": "mg"
+        },
+        {
+          "name": "pantoprazole",
+          "dosage_mg": 40.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "domperidone:30mg + pantoprazole:40mg",
+      "salt_hash": "28bda5a98773",
+      "mrp": 210.0,
+      "pack_size": 15,
+      "unit_price": 14.0,
+      "total_active_mg": 70.0,
+      "price_per_mg": 0.2,
+      "therapeutic_class": "Gastrointestinal",
+      "is_generic": false,
+      "url": "http://medmart.mock.local/catalog?page=3#MM-015"
+    },
+    {
+      "sku_id": "MM-016",
+      "brand_name": "PantoDom Generic",
+      "pharmacy_name": "MedMart",
+      "raw_composition": "Pantoprazole 40mg + Domperidone 30mg",
+      "ingredients": [
+        {
+          "name": "domperidone",
+          "dosage_mg": 30.0,
+          "unit": "mg"
+        },
+        {
+          "name": "pantoprazole",
+          "dosage_mg": 40.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "domperidone:30mg + pantoprazole:40mg",
+      "salt_hash": "28bda5a98773",
+      "mrp": 68.0,
+      "pack_size": 15,
+      "unit_price": 4.533333,
+      "total_active_mg": 70.0,
+      "price_per_mg": 0.064762,
+      "therapeutic_class": "Gastrointestinal",
+      "is_generic": true,
+      "url": "http://medmart.mock.local/catalog?page=3#MM-016"
+    },
+    {
+      "sku_id": "MM-017",
+      "brand_name": "Omez 20",
+      "pharmacy_name": "MedMart",
+      "raw_composition": "Omeprazole Magnesium 20mg",
+      "ingredients": [
+        {
+          "name": "omeprazole",
+          "dosage_mg": 20.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "omeprazole:20mg",
+      "salt_hash": "a0258648e238",
+      "mrp": 62.0,
+      "pack_size": 15,
+      "unit_price": 4.133333,
+      "total_active_mg": 20.0,
+      "price_per_mg": 0.206667,
+      "therapeutic_class": "Gastrointestinal",
+      "is_generic": false,
+      "url": "http://medmart.mock.local/catalog?page=3#MM-017"
+    },
+    {
+      "sku_id": "MM-018",
+      "brand_name": "Razo-D",
+      "pharmacy_name": "MedMart",
+      "raw_composition": "Rabeprazole Sodium 20mg + Domperidone 30mg",
+      "ingredients": [
+        {
+          "name": "domperidone",
+          "dosage_mg": 30.0,
+          "unit": "mg"
+        },
+        {
+          "name": "rabeprazole",
+          "dosage_mg": 20.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "domperidone:30mg + rabeprazole:20mg",
+      "salt_hash": "161a05e2d623",
+      "mrp": 195.0,
+      "pack_size": 15,
+      "unit_price": 13.0,
+      "total_active_mg": 50.0,
+      "price_per_mg": 0.26,
+      "therapeutic_class": "Gastrointestinal",
+      "is_generic": false,
+      "url": "http://medmart.mock.local/catalog?page=3#MM-018"
+    },
+    {
+      "sku_id": "MM-019",
+      "brand_name": "Montair LC",
+      "pharmacy_name": "MedMart",
+      "raw_composition": "Montelukast Sodium 10mg + Levocetirizine Dihydrochloride 5mg",
+      "ingredients": [
+        {
+          "name": "levocetirizine",
+          "dosage_mg": 5.0,
+          "unit": "mg"
+        },
+        {
+          "name": "montelukast",
+          "dosage_mg": 10.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "levocetirizine:5mg + montelukast:10mg",
+      "salt_hash": "8d1252ef6d59",
+      "mrp": 225.0,
+      "pack_size": 15,
+      "unit_price": 15.0,
+      "total_active_mg": 15.0,
+      "price_per_mg": 1.0,
+      "therapeutic_class": "Antihistamine",
+      "is_generic": false,
+      "url": "http://medmart.mock.local/catalog?page=4#MM-019"
+    },
+    {
+      "sku_id": "MM-020",
+      "brand_name": "Cetzine 10",
+      "pharmacy_name": "MedMart",
+      "raw_composition": "Cetirizine Dihydrochloride 10mg",
+      "ingredients": [
+        {
+          "name": "cetirizine",
+          "dosage_mg": 10.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "cetirizine:10mg",
+      "salt_hash": "c91c47b73dad",
+      "mrp": 24.0,
+      "pack_size": 10,
+      "unit_price": 2.4,
+      "total_active_mg": 10.0,
+      "price_per_mg": 0.24,
+      "therapeutic_class": "Antihistamine",
+      "is_generic": false,
+      "url": "http://medmart.mock.local/catalog?page=4#MM-020"
+    },
+    {
+      "sku_id": "MM-021",
+      "brand_name": "Thyronorm 50",
+      "pharmacy_name": "MedMart",
+      "raw_composition": "Levothyroxine Sodium 50mcg",
+      "ingredients": [
+        {
+          "name": "levothyroxine",
+          "dosage_mg": 0.05,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "levothyroxine:0.05mg",
+      "salt_hash": "f82c6351a3ca",
+      "mrp": 115.0,
+      "pack_size": 100,
+      "unit_price": 1.15,
+      "total_active_mg": 0.05,
+      "price_per_mg": 23.0,
+      "therapeutic_class": "Endocrine",
+      "is_generic": false,
+      "url": "http://medmart.mock.local/catalog?page=4#MM-021"
+    },
+    {
+      "sku_id": "CP-001",
+      "brand_name": "Metacin Ex",
+      "pharmacy_name": "CarePlus",
+      "raw_composition": "Caffeine 30 mg + Acetaminophen IP 500 mg",
+      "ingredients": [
+        {
+          "name": "caffeine",
+          "dosage_mg": 30.0,
+          "unit": "mg"
+        },
+        {
+          "name": "paracetamol",
+          "dosage_mg": 500.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "caffeine:30mg + paracetamol:500mg",
+      "salt_hash": "9a86a127dc6c",
+      "mrp": 44.0,
+      "pack_size": 10,
+      "unit_price": 4.4,
+      "total_active_mg": 530.0,
+      "price_per_mg": 0.008302,
+      "therapeutic_class": "Analgesic",
+      "is_generic": false,
+      "url": "http://careplus.mock.local/drugs?p=1#CP-001"
+    },
+    {
+      "sku_id": "CP-002",
+      "brand_name": "Calpol 650",
+      "pharmacy_name": "CarePlus",
+      "raw_composition": "Acetaminophen 650 mg",
+      "ingredients": [
+        {
+          "name": "paracetamol",
+          "dosage_mg": 650.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "paracetamol:650mg",
+      "salt_hash": "168b61cca137",
+      "mrp": 32.0,
+      "pack_size": 15,
+      "unit_price": 2.133333,
+      "total_active_mg": 650.0,
+      "price_per_mg": 0.003282,
+      "therapeutic_class": "Analgesic",
+      "is_generic": false,
+      "url": "http://careplus.mock.local/drugs?p=1#CP-002"
+    },
+    {
+      "sku_id": "CP-003",
+      "brand_name": "Ibugesic Plus",
+      "pharmacy_name": "CarePlus",
+      "raw_composition": "Paracetamol 325mg + Ibuprofen IP 400mg",
+      "ingredients": [
+        {
+          "name": "ibuprofen",
+          "dosage_mg": 400.0,
+          "unit": "mg"
+        },
+        {
+          "name": "paracetamol",
+          "dosage_mg": 325.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "ibuprofen:400mg + paracetamol:325mg",
+      "salt_hash": "ac57d1b6a5ce",
+      "mrp": 42.0,
+      "pack_size": 20,
+      "unit_price": 2.1,
+      "total_active_mg": 725.0,
+      "price_per_mg": 0.002897,
+      "therapeutic_class": "Analgesic",
+      "is_generic": false,
+      "url": "http://careplus.mock.local/drugs?p=1#CP-003"
+    },
+    {
+      "sku_id": "CP-004",
+      "brand_name": "Clavam 625",
+      "pharmacy_name": "CarePlus",
+      "raw_composition": "Amoxycillin 500 mg + Clavulanate Potassium 125 mg",
+      "ingredients": [
+        {
+          "name": "amoxicillin",
+          "dosage_mg": 500.0,
+          "unit": "mg"
+        },
+        {
+          "name": "clavulanic acid",
+          "dosage_mg": 125.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "amoxicillin:500mg + clavulanic acid:125mg",
+      "salt_hash": "9a9117a25559",
+      "mrp": 205.0,
+      "pack_size": 10,
+      "unit_price": 20.5,
+      "total_active_mg": 625.0,
+      "price_per_mg": 0.0328,
+      "therapeutic_class": "Antibiotic",
+      "is_generic": false,
+      "url": "http://careplus.mock.local/drugs?p=1#CP-004"
+    },
+    {
+      "sku_id": "CP-005",
+      "brand_name": "Azee 500",
+      "pharmacy_name": "CarePlus",
+      "raw_composition": "Azithromycin IP 500 mg",
+      "ingredients": [
+        {
+          "name": "azithromycin",
+          "dosage_mg": 500.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "azithromycin:500mg",
+      "salt_hash": "79c056704e0f",
+      "mrp": 126.0,
+      "pack_size": 5,
+      "unit_price": 25.2,
+      "total_active_mg": 500.0,
+      "price_per_mg": 0.0504,
+      "therapeutic_class": "Antibiotic",
+      "is_generic": false,
+      "url": "http://careplus.mock.local/drugs?p=1#CP-005"
+    },
+    {
+      "sku_id": "CP-006",
+      "brand_name": "Zifi 200",
+      "pharmacy_name": "CarePlus",
+      "raw_composition": "Cefixime 200 mg",
+      "ingredients": [
+        {
+          "name": "cefixime",
+          "dosage_mg": 200.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "cefixime:200mg",
+      "salt_hash": "6b40532067c3",
+      "mrp": 112.0,
+      "pack_size": 10,
+      "unit_price": 11.2,
+      "total_active_mg": 200.0,
+      "price_per_mg": 0.056,
+      "therapeutic_class": "Antibiotic",
+      "is_generic": false,
+      "url": "http://careplus.mock.local/drugs?p=1#CP-006"
+    },
+    {
+      "sku_id": "CP-007",
+      "brand_name": "Amaryl M2",
+      "pharmacy_name": "CarePlus",
+      "raw_composition": "Glimepiride 2mg + Metformin HCl 500mg",
+      "ingredients": [
+        {
+          "name": "glimepiride",
+          "dosage_mg": 2.0,
+          "unit": "mg"
+        },
+        {
+          "name": "metformin",
+          "dosage_mg": 500.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "glimepiride:2mg + metformin:500mg",
+      "salt_hash": "baa01514c6c6",
+      "mrp": 165.0,
+      "pack_size": 15,
+      "unit_price": 11.0,
+      "total_active_mg": 502.0,
+      "price_per_mg": 0.021912,
+      "therapeutic_class": "Antidiabetic",
+      "is_generic": false,
+      "url": "http://careplus.mock.local/drugs?p=2#CP-007"
+    },
+    {
+      "sku_id": "CP-008",
+      "brand_name": "Cetapin XR 500",
+      "pharmacy_name": "CarePlus",
+      "raw_composition": "Metformin HCl 500 mg",
+      "ingredients": [
+        {
+          "name": "metformin",
+          "dosage_mg": 500.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "metformin:500mg",
+      "salt_hash": "8f80accc3192",
+      "mrp": 46.0,
+      "pack_size": 20,
+      "unit_price": 2.3,
+      "total_active_mg": 500.0,
+      "price_per_mg": 0.0046,
+      "therapeutic_class": "Antidiabetic",
+      "is_generic": false,
+      "url": "http://careplus.mock.local/drugs?p=2#CP-008"
+    },
+    {
+      "sku_id": "CP-009",
+      "brand_name": "Istamet 50/500",
+      "pharmacy_name": "CarePlus",
+      "raw_composition": "Metformin 500mg + Sitagliptin 50mg",
+      "ingredients": [
+        {
+          "name": "metformin",
+          "dosage_mg": 500.0,
+          "unit": "mg"
+        },
+        {
+          "name": "sitagliptin",
+          "dosage_mg": 50.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "metformin:500mg + sitagliptin:50mg",
+      "salt_hash": "64f8742a2dee",
+      "mrp": 265.0,
+      "pack_size": 14,
+      "unit_price": 18.928571,
+      "total_active_mg": 550.0,
+      "price_per_mg": 0.034416,
+      "therapeutic_class": "Antidiabetic",
+      "is_generic": false,
+      "url": "http://careplus.mock.local/drugs?p=2#CP-009"
+    },
+    {
+      "sku_id": "CP-010",
+      "brand_name": "Storvas 20",
+      "pharmacy_name": "CarePlus",
+      "raw_composition": "Atorvastatin IP 20 mg",
+      "ingredients": [
+        {
+          "name": "atorvastatin",
+          "dosage_mg": 20.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "atorvastatin:20mg",
+      "salt_hash": "761206e8e873",
+      "mrp": 142.0,
+      "pack_size": 15,
+      "unit_price": 9.466667,
+      "total_active_mg": 20.0,
+      "price_per_mg": 0.473333,
+      "therapeutic_class": "Cardiovascular",
+      "is_generic": false,
+      "url": "http://careplus.mock.local/drugs?p=2#CP-010"
+    },
+    {
+      "sku_id": "CP-011",
+      "brand_name": "Tazloc 40",
+      "pharmacy_name": "CarePlus",
+      "raw_composition": "Telmisartan 40 mg",
+      "ingredients": [
+        {
+          "name": "telmisartan",
+          "dosage_mg": 40.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "telmisartan:40mg",
+      "salt_hash": "f2842695e6ae",
+      "mrp": 174.0,
+      "pack_size": 15,
+      "unit_price": 11.6,
+      "total_active_mg": 40.0,
+      "price_per_mg": 0.29,
+      "therapeutic_class": "Cardiovascular",
+      "is_generic": false,
+      "url": "http://careplus.mock.local/drugs?p=2#CP-011"
+    },
+    {
+      "sku_id": "CP-012",
+      "brand_name": "Amlokind 5",
+      "pharmacy_name": "CarePlus",
+      "raw_composition": "Amlodipine 5mg",
+      "ingredients": [
+        {
+          "name": "amlodipine",
+          "dosage_mg": 5.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "amlodipine:5mg",
+      "salt_hash": "7d3504ea8ff8",
+      "mrp": 38.0,
+      "pack_size": 15,
+      "unit_price": 2.533333,
+      "total_active_mg": 5.0,
+      "price_per_mg": 0.506667,
+      "therapeutic_class": "Cardiovascular",
+      "is_generic": false,
+      "url": "http://careplus.mock.local/drugs?p=2#CP-012"
+    },
+    {
+      "sku_id": "CP-013",
+      "brand_name": "Pantocid DSR",
+      "pharmacy_name": "CarePlus",
+      "raw_composition": "Domperidone 30 mg + Pantoprazole 40 mg",
+      "ingredients": [
+        {
+          "name": "domperidone",
+          "dosage_mg": 30.0,
+          "unit": "mg"
+        },
+        {
+          "name": "pantoprazole",
+          "dosage_mg": 40.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "domperidone:30mg + pantoprazole:40mg",
+      "salt_hash": "28bda5a98773",
+      "mrp": 205.0,
+      "pack_size": 15,
+      "unit_price": 13.666667,
+      "total_active_mg": 70.0,
+      "price_per_mg": 0.195238,
+      "therapeutic_class": "Gastrointestinal",
+      "is_generic": false,
+      "url": "http://careplus.mock.local/drugs?p=3#CP-013"
+    },
+    {
+      "sku_id": "CP-014",
+      "brand_name": "Ocid 20",
+      "pharmacy_name": "CarePlus",
+      "raw_composition": "Omeprazole 20 mg",
+      "ingredients": [
+        {
+          "name": "omeprazole",
+          "dosage_mg": 20.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "omeprazole:20mg",
+      "salt_hash": "a0258648e238",
+      "mrp": 55.0,
+      "pack_size": 15,
+      "unit_price": 3.666667,
+      "total_active_mg": 20.0,
+      "price_per_mg": 0.183333,
+      "therapeutic_class": "Gastrointestinal",
+      "is_generic": false,
+      "url": "http://careplus.mock.local/drugs?p=3#CP-014"
+    },
+    {
+      "sku_id": "CP-015",
+      "brand_name": "Veloz-D",
+      "pharmacy_name": "CarePlus",
+      "raw_composition": "Rabeprazole 20mg + Domperidone Maleate 30mg",
+      "ingredients": [
+        {
+          "name": "domperidone",
+          "dosage_mg": 30.0,
+          "unit": "mg"
+        },
+        {
+          "name": "rabeprazole",
+          "dosage_mg": 20.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "domperidone:30mg + rabeprazole:20mg",
+      "salt_hash": "161a05e2d623",
+      "mrp": 178.0,
+      "pack_size": 15,
+      "unit_price": 11.866667,
+      "total_active_mg": 50.0,
+      "price_per_mg": 0.237333,
+      "therapeutic_class": "Gastrointestinal",
+      "is_generic": false,
+      "url": "http://careplus.mock.local/drugs?p=3#CP-015"
+    },
+    {
+      "sku_id": "CP-016",
+      "brand_name": "Monticope",
+      "pharmacy_name": "CarePlus",
+      "raw_composition": "Levocetirizine HCl 5mg + Montelukast 10mg",
+      "ingredients": [
+        {
+          "name": "levocetirizine",
+          "dosage_mg": 5.0,
+          "unit": "mg"
+        },
+        {
+          "name": "montelukast",
+          "dosage_mg": 10.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "levocetirizine:5mg + montelukast:10mg",
+      "salt_hash": "8d1252ef6d59",
+      "mrp": 198.0,
+      "pack_size": 15,
+      "unit_price": 13.2,
+      "total_active_mg": 15.0,
+      "price_per_mg": 0.88,
+      "therapeutic_class": "Antihistamine",
+      "is_generic": false,
+      "url": "http://careplus.mock.local/drugs?p=3#CP-016"
+    },
+    {
+      "sku_id": "CP-017",
+      "brand_name": "Okacet 10",
+      "pharmacy_name": "CarePlus",
+      "raw_composition": "Cetirizine HCl 10mg",
+      "ingredients": [
+        {
+          "name": "cetirizine",
+          "dosage_mg": 10.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "cetirizine:10mg",
+      "salt_hash": "c91c47b73dad",
+      "mrp": 21.0,
+      "pack_size": 10,
+      "unit_price": 2.1,
+      "total_active_mg": 10.0,
+      "price_per_mg": 0.21,
+      "therapeutic_class": "Antihistamine",
+      "is_generic": false,
+      "url": "http://careplus.mock.local/drugs?p=3#CP-017"
+    },
+    {
+      "sku_id": "CP-018",
+      "brand_name": "Eltroxin 50",
+      "pharmacy_name": "CarePlus",
+      "raw_composition": "Levothyroxine 0.05mg",
+      "ingredients": [
+        {
+          "name": "levothyroxine",
+          "dosage_mg": 0.05,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "levothyroxine:0.05mg",
+      "salt_hash": "f82c6351a3ca",
+      "mrp": 108.0,
+      "pack_size": 100,
+      "unit_price": 1.08,
+      "total_active_mg": 0.05,
+      "price_per_mg": 21.6,
+      "therapeutic_class": "Endocrine",
+      "is_generic": false,
+      "url": "http://careplus.mock.local/drugs?p=3#CP-018"
+    },
+    {
+      "sku_id": "JA-001",
+      "brand_name": "JA Paracetamol-Caffeine",
+      "pharmacy_name": "JanAushadhi",
+      "raw_composition": "Paracetamol 500mg + Caffeine 30mg",
+      "ingredients": [
+        {
+          "name": "caffeine",
+          "dosage_mg": 30.0,
+          "unit": "mg"
+        },
+        {
+          "name": "paracetamol",
+          "dosage_mg": 500.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "caffeine:30mg + paracetamol:500mg",
+      "salt_hash": "9a86a127dc6c",
+      "mrp": 11.0,
+      "pack_size": 10,
+      "unit_price": 1.1,
+      "total_active_mg": 530.0,
+      "price_per_mg": 0.002075,
+      "therapeutic_class": "Analgesic",
+      "is_generic": true,
+      "url": "http://janaushadhi.mock.local/generics?pg=1#JA-001"
+    },
+    {
+      "sku_id": "JA-002",
+      "brand_name": "JA Paracetamol 650",
+      "pharmacy_name": "JanAushadhi",
+      "raw_composition": "Paracetamol 650mg",
+      "ingredients": [
+        {
+          "name": "paracetamol",
+          "dosage_mg": 650.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "paracetamol:650mg",
+      "salt_hash": "168b61cca137",
+      "mrp": 12.0,
+      "pack_size": 15,
+      "unit_price": 0.8,
+      "total_active_mg": 650.0,
+      "price_per_mg": 0.001231,
+      "therapeutic_class": "Analgesic",
+      "is_generic": true,
+      "url": "http://janaushadhi.mock.local/generics?pg=1#JA-002"
+    },
+    {
+      "sku_id": "JA-003",
+      "brand_name": "JA Ibuprofen-Para",
+      "pharmacy_name": "JanAushadhi",
+      "raw_composition": "Ibuprofen 400mg + Paracetamol 325mg",
+      "ingredients": [
+        {
+          "name": "ibuprofen",
+          "dosage_mg": 400.0,
+          "unit": "mg"
+        },
+        {
+          "name": "paracetamol",
+          "dosage_mg": 325.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "ibuprofen:400mg + paracetamol:325mg",
+      "salt_hash": "ac57d1b6a5ce",
+      "mrp": 14.0,
+      "pack_size": 20,
+      "unit_price": 0.7,
+      "total_active_mg": 725.0,
+      "price_per_mg": 0.000966,
+      "therapeutic_class": "Analgesic",
+      "is_generic": true,
+      "url": "http://janaushadhi.mock.local/generics?pg=1#JA-003"
+    },
+    {
+      "sku_id": "JA-004",
+      "brand_name": "JA Amoxi-Clav 625",
+      "pharmacy_name": "JanAushadhi",
+      "raw_composition": "Amoxicillin 500mg + Clavulanic Acid 125mg",
+      "ingredients": [
+        {
+          "name": "amoxicillin",
+          "dosage_mg": 500.0,
+          "unit": "mg"
+        },
+        {
+          "name": "clavulanic acid",
+          "dosage_mg": 125.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "amoxicillin:500mg + clavulanic acid:125mg",
+      "salt_hash": "9a9117a25559",
+      "mrp": 58.0,
+      "pack_size": 10,
+      "unit_price": 5.8,
+      "total_active_mg": 625.0,
+      "price_per_mg": 0.00928,
+      "therapeutic_class": "Antibiotic",
+      "is_generic": true,
+      "url": "http://janaushadhi.mock.local/generics?pg=1#JA-004"
+    },
+    {
+      "sku_id": "JA-005",
+      "brand_name": "JA Azithromycin 500",
+      "pharmacy_name": "JanAushadhi",
+      "raw_composition": "Azithromycin 500mg",
+      "ingredients": [
+        {
+          "name": "azithromycin",
+          "dosage_mg": 500.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "azithromycin:500mg",
+      "salt_hash": "79c056704e0f",
+      "mrp": 42.0,
+      "pack_size": 5,
+      "unit_price": 8.4,
+      "total_active_mg": 500.0,
+      "price_per_mg": 0.0168,
+      "therapeutic_class": "Antibiotic",
+      "is_generic": true,
+      "url": "http://janaushadhi.mock.local/generics?pg=1#JA-005"
+    },
+    {
+      "sku_id": "JA-006",
+      "brand_name": "JA Cefixime 200",
+      "pharmacy_name": "JanAushadhi",
+      "raw_composition": "Cefixime 200mg",
+      "ingredients": [
+        {
+          "name": "cefixime",
+          "dosage_mg": 200.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "cefixime:200mg",
+      "salt_hash": "6b40532067c3",
+      "mrp": 39.0,
+      "pack_size": 10,
+      "unit_price": 3.9,
+      "total_active_mg": 200.0,
+      "price_per_mg": 0.0195,
+      "therapeutic_class": "Antibiotic",
+      "is_generic": true,
+      "url": "http://janaushadhi.mock.local/generics?pg=1#JA-006"
+    },
+    {
+      "sku_id": "JA-007",
+      "brand_name": "JA Glimepiride-Metformin",
+      "pharmacy_name": "JanAushadhi",
+      "raw_composition": "Metformin 500mg + Glimepiride 2mg",
+      "ingredients": [
+        {
+          "name": "glimepiride",
+          "dosage_mg": 2.0,
+          "unit": "mg"
+        },
+        {
+          "name": "metformin",
+          "dosage_mg": 500.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "glimepiride:2mg + metformin:500mg",
+      "salt_hash": "baa01514c6c6",
+      "mrp": 28.0,
+      "pack_size": 15,
+      "unit_price": 1.866667,
+      "total_active_mg": 502.0,
+      "price_per_mg": 0.003718,
+      "therapeutic_class": "Antidiabetic",
+      "is_generic": true,
+      "url": "http://janaushadhi.mock.local/generics?pg=2#JA-007"
+    },
+    {
+      "sku_id": "JA-008",
+      "brand_name": "JA Metformin 500",
+      "pharmacy_name": "JanAushadhi",
+      "raw_composition": "Metformin 500mg",
+      "ingredients": [
+        {
+          "name": "metformin",
+          "dosage_mg": 500.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "metformin:500mg",
+      "salt_hash": "8f80accc3192",
+      "mrp": 14.0,
+      "pack_size": 20,
+      "unit_price": 0.7,
+      "total_active_mg": 500.0,
+      "price_per_mg": 0.0014,
+      "therapeutic_class": "Antidiabetic",
+      "is_generic": true,
+      "url": "http://janaushadhi.mock.local/generics?pg=2#JA-008"
+    },
+    {
+      "sku_id": "JA-009",
+      "brand_name": "JA Sitagliptin-Metformin",
+      "pharmacy_name": "JanAushadhi",
+      "raw_composition": "Sitagliptin 50mg + Metformin 500mg",
+      "ingredients": [
+        {
+          "name": "metformin",
+          "dosage_mg": 500.0,
+          "unit": "mg"
+        },
+        {
+          "name": "sitagliptin",
+          "dosage_mg": 50.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "metformin:500mg + sitagliptin:50mg",
+      "salt_hash": "64f8742a2dee",
+      "mrp": 84.0,
+      "pack_size": 14,
+      "unit_price": 6.0,
+      "total_active_mg": 550.0,
+      "price_per_mg": 0.010909,
+      "therapeutic_class": "Antidiabetic",
+      "is_generic": true,
+      "url": "http://janaushadhi.mock.local/generics?pg=2#JA-009"
+    },
+    {
+      "sku_id": "JA-010",
+      "brand_name": "JA Atorvastatin 20",
+      "pharmacy_name": "JanAushadhi",
+      "raw_composition": "Atorvastatin 20mg",
+      "ingredients": [
+        {
+          "name": "atorvastatin",
+          "dosage_mg": 20.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "atorvastatin:20mg",
+      "salt_hash": "761206e8e873",
+      "mrp": 19.0,
+      "pack_size": 15,
+      "unit_price": 1.266667,
+      "total_active_mg": 20.0,
+      "price_per_mg": 0.063333,
+      "therapeutic_class": "Cardiovascular",
+      "is_generic": true,
+      "url": "http://janaushadhi.mock.local/generics?pg=2#JA-010"
+    },
+    {
+      "sku_id": "JA-011",
+      "brand_name": "JA Telmisartan 40",
+      "pharmacy_name": "JanAushadhi",
+      "raw_composition": "Telmisartan 40mg",
+      "ingredients": [
+        {
+          "name": "telmisartan",
+          "dosage_mg": 40.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "telmisartan:40mg",
+      "salt_hash": "f2842695e6ae",
+      "mrp": 22.0,
+      "pack_size": 15,
+      "unit_price": 1.466667,
+      "total_active_mg": 40.0,
+      "price_per_mg": 0.036667,
+      "therapeutic_class": "Cardiovascular",
+      "is_generic": true,
+      "url": "http://janaushadhi.mock.local/generics?pg=2#JA-011"
+    },
+    {
+      "sku_id": "JA-012",
+      "brand_name": "JA Amlodipine 5",
+      "pharmacy_name": "JanAushadhi",
+      "raw_composition": "Amlodipine 5mg",
+      "ingredients": [
+        {
+          "name": "amlodipine",
+          "dosage_mg": 5.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "amlodipine:5mg",
+      "salt_hash": "7d3504ea8ff8",
+      "mrp": 7.5,
+      "pack_size": 15,
+      "unit_price": 0.5,
+      "total_active_mg": 5.0,
+      "price_per_mg": 0.1,
+      "therapeutic_class": "Cardiovascular",
+      "is_generic": true,
+      "url": "http://janaushadhi.mock.local/generics?pg=2#JA-012"
+    },
+    {
+      "sku_id": "JA-013",
+      "brand_name": "JA Pantoprazole-Dom",
+      "pharmacy_name": "JanAushadhi",
+      "raw_composition": "Pantoprazole 40mg + Domperidone 30mg",
+      "ingredients": [
+        {
+          "name": "domperidone",
+          "dosage_mg": 30.0,
+          "unit": "mg"
+        },
+        {
+          "name": "pantoprazole",
+          "dosage_mg": 40.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "domperidone:30mg + pantoprazole:40mg",
+      "salt_hash": "28bda5a98773",
+      "mrp": 26.0,
+      "pack_size": 15,
+      "unit_price": 1.733333,
+      "total_active_mg": 70.0,
+      "price_per_mg": 0.024762,
+      "therapeutic_class": "Gastrointestinal",
+      "is_generic": true,
+      "url": "http://janaushadhi.mock.local/generics?pg=3#JA-013"
+    },
+    {
+      "sku_id": "JA-014",
+      "brand_name": "JA Omeprazole 20",
+      "pharmacy_name": "JanAushadhi",
+      "raw_composition": "Omeprazole 20mg",
+      "ingredients": [
+        {
+          "name": "omeprazole",
+          "dosage_mg": 20.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "omeprazole:20mg",
+      "salt_hash": "a0258648e238",
+      "mrp": 12.5,
+      "pack_size": 15,
+      "unit_price": 0.833333,
+      "total_active_mg": 20.0,
+      "price_per_mg": 0.041667,
+      "therapeutic_class": "Gastrointestinal",
+      "is_generic": true,
+      "url": "http://janaushadhi.mock.local/generics?pg=3#JA-014"
+    },
+    {
+      "sku_id": "JA-015",
+      "brand_name": "JA Rabeprazole-Dom",
+      "pharmacy_name": "JanAushadhi",
+      "raw_composition": "Rabeprazole 20mg + Domperidone 30mg",
+      "ingredients": [
+        {
+          "name": "domperidone",
+          "dosage_mg": 30.0,
+          "unit": "mg"
+        },
+        {
+          "name": "rabeprazole",
+          "dosage_mg": 20.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "domperidone:30mg + rabeprazole:20mg",
+      "salt_hash": "161a05e2d623",
+      "mrp": 29.0,
+      "pack_size": 15,
+      "unit_price": 1.933333,
+      "total_active_mg": 50.0,
+      "price_per_mg": 0.038667,
+      "therapeutic_class": "Gastrointestinal",
+      "is_generic": true,
+      "url": "http://janaushadhi.mock.local/generics?pg=3#JA-015"
+    },
+    {
+      "sku_id": "JA-016",
+      "brand_name": "JA Montelukast-Levo",
+      "pharmacy_name": "JanAushadhi",
+      "raw_composition": "Montelukast 10mg + Levocetirizine 5mg",
+      "ingredients": [
+        {
+          "name": "levocetirizine",
+          "dosage_mg": 5.0,
+          "unit": "mg"
+        },
+        {
+          "name": "montelukast",
+          "dosage_mg": 10.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "levocetirizine:5mg + montelukast:10mg",
+      "salt_hash": "8d1252ef6d59",
+      "mrp": 27.0,
+      "pack_size": 15,
+      "unit_price": 1.8,
+      "total_active_mg": 15.0,
+      "price_per_mg": 0.12,
+      "therapeutic_class": "Antihistamine",
+      "is_generic": true,
+      "url": "http://janaushadhi.mock.local/generics?pg=3#JA-016"
+    },
+    {
+      "sku_id": "JA-017",
+      "brand_name": "JA Cetirizine 10",
+      "pharmacy_name": "JanAushadhi",
+      "raw_composition": "Cetirizine 10mg",
+      "ingredients": [
+        {
+          "name": "cetirizine",
+          "dosage_mg": 10.0,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "cetirizine:10mg",
+      "salt_hash": "c91c47b73dad",
+      "mrp": 4.5,
+      "pack_size": 10,
+      "unit_price": 0.45,
+      "total_active_mg": 10.0,
+      "price_per_mg": 0.045,
+      "therapeutic_class": "Antihistamine",
+      "is_generic": true,
+      "url": "http://janaushadhi.mock.local/generics?pg=3#JA-017"
+    },
+    {
+      "sku_id": "JA-018",
+      "brand_name": "JA Levothyroxine 50",
+      "pharmacy_name": "JanAushadhi",
+      "raw_composition": "Levothyroxine 50mcg",
+      "ingredients": [
+        {
+          "name": "levothyroxine",
+          "dosage_mg": 0.05,
+          "unit": "mg"
+        }
+      ],
+      "composition_signature": "levothyroxine:0.05mg",
+      "salt_hash": "f82c6351a3ca",
+      "mrp": 32.0,
+      "pack_size": 100,
+      "unit_price": 0.32,
+      "total_active_mg": 0.05,
+      "price_per_mg": 6.4,
+      "therapeutic_class": "Endocrine",
+      "is_generic": true,
+      "url": "http://janaushadhi.mock.local/generics?pg=3#JA-018"
+    }
+  ]
+}

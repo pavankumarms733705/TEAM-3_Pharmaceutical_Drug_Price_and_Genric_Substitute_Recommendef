@@ -1,0 +1,123 @@
+{
+  "latest": "v9",
+  "versions": [
+    {
+      "version": "v1",
+      "created_at": "2026-12-09T09:55:06.849511+00:00",
+      "total_listings": 57,
+      "unique_canonical_drugs": 18,
+      "pharmacies": [
+        "CarePlus",
+        "JanAushadhi",
+        "MedMart"
+      ],
+      "json_path": "data\\snapshots\\drug_master_v1.json",
+      "csv_path": "data\\snapshots\\drug_master_v1.csv"
+    },
+    {
+      "version": "v2",
+      "created_at": "2026-12-09T09:56:35.891737+00:00",
+      "total_listings": 57,
+      "unique_canonical_drugs": 18,
+      "pharmacies": [
+        "CarePlus",
+        "JanAushadhi",
+        "MedMart"
+      ],
+      "json_path": "data\\snapshots\\drug_master_v2.json",
+      "csv_path": "data\\snapshots\\drug_master_v2.csv"
+    },
+    {
+      "version": "v3",
+      "created_at": "2026-12-09T10:01:20.707256+00:00",
+      "total_listings": 57,
+      "unique_canonical_drugs": 18,
+      "pharmacies": [
+        "CarePlus",
+        "JanAushadhi",
+        "MedMart"
+      ],
+      "json_path": "data\\snapshots\\drug_master_v3.json",
+      "csv_path": "data\\snapshots\\drug_master_v3.csv"
+    },
+    {
+      "version": "v4",
+      "created_at": "2026-12-09T10:07:59.841326+00:00",
+      "total_listings": 57,
+      "unique_canonical_drugs": 18,
+      "pharmacies": [
+        "CarePlus",
+        "JanAushadhi",
+        "MedMart"
+      ],
+      "json_path": "data\\snapshots\\drug_master_v4.json",
+      "csv_path": "data\\snapshots\\drug_master_v4.csv"
+    },
+    {
+      "version": "v5",
+      "created_at": "2026-12-09T10:22:59.423259+00:00",
+      "total_listings": 57,
+      "unique_canonical_drugs": 18,
+      "pharmacies": [
+        "CarePlus",
+        "JanAushadhi",
+        "MedMart"
+      ],
+      "json_path": "data\\snapshots\\drug_master_v5.json",
+      "csv_path": "data\\snapshots\\drug_master_v5.csv"
+    },
+    {
+      "version": "v6",
+      "created_at": "2026-12-09T10:27:30.080149+00:00",
+      "total_listings": 57,
+      "unique_canonical_drugs": 18,
+      "pharmacies": [
+        "CarePlus",
+        "JanAushadhi",
+        "MedMart"
+      ],
+      "json_path": "data\\snapshots\\drug_master_v6.json",
+      "csv_path": "data\\snapshots\\drug_master_v6.csv"
+    },
+    {
+      "version": "v7",
+      "created_at": "2026-12-09T10:27:57.911072+00:00",
+      "total_listings": 57,
+      "unique_canonical_drugs": 18,
+      "pharmacies": [
+        "CarePlus",
+        "JanAushadhi",
+        "MedMart"
+      ],
+      "json_path": "data\\snapshots\\drug_master_v7.json",
+      "csv_path": "data\\snapshots\\drug_master_v7.csv"
+    },
+    {
+      "version": "v8",
+      "created_at": "2026-12-09T10:35:28.112521+00:00",
+      "total_listings": 63,
+      "unique_canonical_drugs": 20,
+      "pharmacies": [
+        "CarePlus",
+        "JanAushadhi",
+        "MedMart"
+      ],
+      "json_path": "data\\snapshots\\drug_master_v8.json",
+      "csv_path": "data\\snapshots\\drug_master_v8.csv"
+    },
+    {
+      "version": "v9",
+      "created_at": "2026-12-20T03:55:15.091547+00:00",
+      "total_listings": 66,
+      "unique_canonical_drugs": 21,
+      "pharmacies": [
+        "CarePlus",
+        "JanAushadhi",
+        "MedMart"
+      ],
+      "json_path": "data\\snapshots\\drug_master_v9.json",
+      "csv_path": "data\\snapshots\\drug_master_v9.csv",
+      "db_path": "data\\snapshots\\drug_master.db"
+    }
+  ]
+}
