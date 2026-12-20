@@ -98,7 +98,7 @@ python -m unittest discover -s tests -v
 - The SQLite file `drug_master.db` is generated on the first run.
 - Data comes from a local mock server, so no real pharmacy websites are contacted.
 
-## Team
+## Team-3
  
 - Pavan Kumar M S - 26MCAR0204
 - Nandan T R - 26MCAR0075
